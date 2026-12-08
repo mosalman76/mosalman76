@@ -145,7 +145,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/mosalman76/mosalman76/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 </p>
-
 ---
 
 <h3 align="center">⭐ Thanks for visiting my GitHub profile!</h3>
