@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there, I'm Mohammad Salman 👋
 
-<!--
-**mosalman76/mosalman76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### DevOps Engineer | AWS | Linux | Docker | CI/CD | Terraform
 
-Here are some ideas to get you started:
+I'm a DevOps Engineer passionate about cloud infrastructure, automation, application deployment, and building reliable systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+- **Cloud:** AWS (EC2, VPC, IAM, S3, RDS, CloudWatch)
+- **Operating Systems:** Linux, Ubuntu, Windows
+- **CI/CD:** Jenkins, GitHub Actions
+- **Containers:** Docker, Kubernetes
+- **Infrastructure as Code:** Terraform
+- **Version Control:** Git, GitHub
+- **Monitoring:** Prometheus, Grafana
+- **Scripting:** Python, Bash
+
+## 🚀 My Projects
+
+- AWS EC2 Application Deployment
+- Docker Containerization
+- CI/CD Automation using GitHub Actions
+- Terraform Infrastructure Automation
+- Linux Server Administration
+
+## 📚 Currently Learning
+
+- Kubernetes
+- Advanced AWS
+- Terraform
+- CI/CD Automation
+- Cloud Monitoring
+
+## 🤝 Connect With Me
+
+- GitHub: [mosalman76](https://github.com/mosalman76)
+- LinkedIn: Add your LinkedIn profile URL
+
+---
+⭐ Thanks for visiting my profile!
